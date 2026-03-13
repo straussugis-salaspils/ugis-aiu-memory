@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for f in a848cf9070c0607bb adbcb5409a358aabf a3d1125ba5325b25a)",
+      "Bash(do echo \"=== $f ===\")",
+      "Read(//c/Users/17ugi/AppData/Local/Temp/claude/c--Users-17ugi-OneDrive-Documenti-VS-Code/**)",
+      "Bash(done)",
+      "Bash(for f in a848cf9070c0607bb a3d1125ba5325b25a)"
+    ]
+  }
+}
