@@ -1,3 +1,12 @@
+---
+tags:
+  - history/analysis
+  - context
+type: analysis
+status: active
+role: critical-meta-analysis
+---
+
 # Ugis Strauss — Deep Analysis
 *Sources: analysis 1.md, health 1.md, karen.md, self understanding, astrology, all history files*
 

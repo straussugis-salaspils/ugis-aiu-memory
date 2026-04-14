@@ -1,4 +1,18 @@
-Ugis Strauss — Life History
+---
+tags:
+  - history/source
+  - context
+type: narrative
+status: source
+role: primary-source-chronological
+---
+
+# Ugis Strauss — Life History
+
+*Primary source narrative in Ugis's own voice. Used as input for [[Ugis History Esentials]] and [[analysis 1]]. Do not use directly as AI context — load the curated documents instead.*
+
+---
+
 Early Life and Education
 Difficult Childhood — Grades 5-8
 Some early notes. In grade 5 to 8, I was depressed. I had really bad schoolmates. They were abusing me. I hated going to school, but I believe I survived that. And I turned out to be really good at studies, especially at math, and parallel, I was playing chess and got into what in Russian is called первый разряд in chess till grade 8. And that gave me some kind of victories and so on and so forth. Also, my classmates were criminal. Some were criminal, but I kind of survived that and most probably it built resilience in me. And I hated when I was in school, but nowadays, I think there were some good things that came out of it, really.

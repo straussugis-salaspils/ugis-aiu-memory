@@ -1,3 +1,12 @@
+---
+tags:
+  - history/analysis
+  - context
+type: analysis
+status: active
+role: canonical-personality-profile
+---
+
 # Ugis Strauss — Complete Personality Profile
 *Synthesized from all history files. Sources: personal story, structured history, self understanding, astrology, parents files, war scenario, Dzonatans, all friend files, all tough people files including Karen, health files.*
 
