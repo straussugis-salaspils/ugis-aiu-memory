@@ -73,16 +73,15 @@ export default function ComplexPtsdBurnout() {
               <p className="text-sm font-medium text-ink mb-3">Before</p>
               <p className="text-base text-ink-light leading-relaxed">
                 Tracker score 72/105. Prior insight-based work, including EMDR, had not
-                resolved the core pattern. Agency in practical life areas reduced.
-                Self-frame: &ldquo;I&rsquo;m broken.&rdquo;
+                resolved the core pattern. Practical agency substantially reduced
+                across work, financial, and relational domains.
               </p>
             </div>
             <div>
               <p className="text-sm font-medium text-ink mb-3">After — by six-week follow-up</p>
               <p className="text-base text-ink-light leading-relaxed">
                 Tracker score 7/105. Work boundaries established. Practical and financial
-                life actions resumed. Close relationships reopened. Self-frame shifted to
-                stable self-acceptance.
+                life actions resumed. Close relationships reopened.
               </p>
             </div>
           </div>
@@ -103,10 +102,8 @@ export default function ComplexPtsdBurnout() {
               </p>
               <p className="text-base text-ink-light leading-relaxed">
                 Over approximately two months of engagement plus six weeks of self-directed
-                practice, the tracker moved from 72/105 to 7/105. The most informative
-                reduction — from 23/105 to 7/105 — occurred after the engagement closed,
-                with no further sessions. The practitioner was no longer involved. The
-                reduction continued because the client owned the tool.
+                practice, the tracker moved from 72/105 to 7/105. Reduction continued
+                after engagement closed, without further sessions.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
                 Agency returned alongside the score drop, not after it: work boundaries
@@ -127,8 +124,7 @@ export default function ComplexPtsdBurnout() {
               <p className="text-base text-ink-light leading-relaxed">
                 A senior professional in an international technology role. Long trauma
                 history. Prior therapeutic work — including extensive EMDR — had addressed
-                meaning but not resolved the underlying activation. The stable self-frame
-                at intake was &ldquo;I&rsquo;m broken.&rdquo; Sleep was poor. Avoidance
+                meaning but not resolved the underlying activation. Sleep was poor. Avoidance
                 of a close family member was active and initially unrecognised.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
@@ -178,19 +174,17 @@ export default function ComplexPtsdBurnout() {
                 <p className="text-base text-ink-light leading-relaxed">
                   Systematic clearing across life domains: workplace material, the full
                   history of high-pressure presentations beginning from school, family
-                  relationships including the avoidance item, and the &ldquo;I&rsquo;m
-                  broken&rdquo; self-frame, which was specifically worked through and
-                  replaced with stable self-acceptance.
+                  relationships including the avoidance item, and the longstanding
+                  negative self-assessment, which was specifically addressed.
                 </p>
               </div>
               <div>
                 <p className="text-base font-medium text-ink mb-2">Structural recovery and restoration of agency</p>
                 <p className="text-base text-ink-light leading-relaxed">
                   As the activation load reduced, the client began taking practical actions
-                  that had previously felt impossible. These emerged as the pattern cleared —
-                  not as assigned tasks. The movement from &ldquo;I cannot do this&rdquo;
-                  to &ldquo;I did it&rdquo; is the most direct functional indicator in
-                  this case.
+                  that had not previously been taken. These emerged as the pattern cleared —
+                  not as assigned tasks. The practical action record is the most direct
+                  functional indicator in this case.
                 </p>
               </div>
             </div>
@@ -255,9 +249,7 @@ export default function ComplexPtsdBurnout() {
                 were addressed. A personal practice was begun.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
-                The self-frame shifted from &ldquo;I&rsquo;m broken&rdquo; to stable
-                self-acceptance. These changes occurred in parallel with the tracker
-                reduction, not after it.
+                These changes occurred in parallel with the tracker reduction, not after it.
               </p>
             </div>
           </div>
@@ -278,8 +270,7 @@ export default function ComplexPtsdBurnout() {
               </p>
               <p className="text-base text-ink-light leading-relaxed">
                 The post-engagement reduction — from 23 to 7, with no further sessions —
-                is the most methodologically informative data point. It suggests the client
-                had taken ownership of the mechanism of change. It does not prove a
+                is the most methodologically informative data point. It does not prove a
                 mechanism; it records an outcome.
               </p>
             </div>
