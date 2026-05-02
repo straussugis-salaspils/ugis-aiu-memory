@@ -9,7 +9,7 @@ const navLinks = [
   { label: "Evidence", href: "/evidence" },
   { label: "Who This Is For", href: "/who-this-is-for" },
   { label: "1:1 Work", href: "/one-to-one" },
-  { label: "For Organizations", href: "/for-institutions" },
+  { label: "For Organizations", href: "/for-organizations" },
   { label: "About", href: "/about" },
 ];
 
@@ -38,12 +38,12 @@ export default function Nav() {
           </Link>
 
           {/* Desktop nav */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-6">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-sm tracking-wide transition-colors ${
+                className={`text-sm tracking-wide whitespace-nowrap transition-colors ${
                   pathname === link.href || pathname.startsWith(link.href + "/")
                     ? "text-accent"
                     : "text-ink-light hover:text-accent"
@@ -55,12 +55,12 @@ export default function Nav() {
           </nav>
 
           {/* Desktop CTA */}
-          <div className="hidden lg:block">
+          <div className="hidden lg:block shrink-0">
             <Link
               href="https://calendly.com/ugisstrauss/private-1to1-fit-conversation"
-              className="text-sm px-5 py-2.5 bg-accent text-white hover:bg-accent-dim transition-colors tracking-wide"
+              className="text-sm px-5 py-2.5 bg-accent text-white hover:bg-accent-dim transition-colors tracking-wide whitespace-nowrap"
             >
-              Book a conversation
+              Book a first conversation
             </Link>
           </div>
 
@@ -112,7 +112,7 @@ export default function Nav() {
               className="mt-2 inline-block text-sm px-5 py-3 border border-accent text-accent text-center"
               onClick={() => setOpen(false)}
             >
-              Book a conversation
+              Book a first conversation
             </Link>
           </nav>
         </div>

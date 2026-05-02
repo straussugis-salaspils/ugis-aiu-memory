@@ -1,6 +1,7 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Button from "@/components/ui/Button";
+import CaseSummary from "@/components/blocks/CaseSummary";
 
 export const metadata: Metadata = {
   title: "Catastrophic Anxiety and Future Collapse After Stroke | Evidence",
@@ -27,41 +28,18 @@ export default function AnxietyAfterStroke() {
             </h1>
             <p className="text-base text-deep-muted leading-relaxed max-w-2xl mb-4">
               An anonymized practitioner case in which catastrophic anticipation following
-              a stroke reduced substantially, and the change held through later real-world
-              shocks — including a layoff and heart surgery — without collapse or return
-              of the previous pattern.
+              a stroke remained active after medical recovery. The work addressed the
+              internal future-collapse pattern, not the medical condition itself. The
+              change held through later real-world events — a layoff and heart surgery —
+              both navigated without collapse.
             </p>
             <p className="text-sm text-deep-muted/70 leading-relaxed max-w-2xl">
               Retrospective practitioner estimate. No formal tracker. The work did not
-              treat the stroke or any medical condition. It addressed the internal
-              response pattern. Anonymized practitioner record. Not a controlled study.
+              treat the stroke, heart surgery, neurological recovery, or any medical
+              condition. It addressed the internal catastrophic anticipation pattern that
+              remained active after medical recovery. Anonymized practitioner record. Not
+              a controlled study.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* CASE SUMMARY */}
-      <section className="py-14 lg:py-16 bg-surface">
-        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
-          <p className="text-xs uppercase tracking-widest text-accent mb-6">Case summary</p>
-          <div className="max-w-3xl overflow-x-auto">
-            <table className="w-full text-sm border-collapse">
-              <tbody>
-                {[
-                  ["Evidence type", "Retrospective practitioner estimate. Anonymized practitioner record. No formal tracker."],
-                  ["Starting point", "Approximately 70/100 distress and threat activation, retrospective practitioner estimate."],
-                  ["End point", "Approximately 10–15/100 at close of main engagement and at post-pause follow-up."],
-                  ["Functional outcome", "Handled layoff and heart surgery without collapse. New work found. Previous catastrophic-anticipation pattern did not return."],
-                ].map(([label, value]) => (
-                  <tr key={label as string} className="border-b border-border-light">
-                    <td className="py-3 pr-6 text-xs uppercase tracking-widest text-muted-light align-top w-44">
-                      {label}
-                    </td>
-                    <td className="py-3 text-ink-light leading-relaxed">{value}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
           </div>
         </div>
       </section>
@@ -86,6 +64,19 @@ export default function AnxietyAfterStroke() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* CASE SUMMARY */}
+      <section className="py-14 lg:py-16 bg-surface">
+        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+          <p className="text-xs uppercase tracking-widest text-accent mb-6">Case summary</p>
+          <CaseSummary
+            evidenceType="Retrospective practitioner estimate. Anonymized practitioner record. No formal tracker. The work addressed the internal catastrophic anticipation pattern, not the stroke, heart surgery, or any medical condition."
+            startingPoint="Approximately 70/100 distress and threat activation, retrospective practitioner estimate."
+            endPoint="Approximately 10–15/100 at close of main engagement and at post-pause follow-up."
+            functionalOutcome="Handled layoff and heart surgery without collapse. New work found. Previous catastrophic-anticipation pattern did not return."
+          />
         </div>
       </section>
 
@@ -219,9 +210,9 @@ export default function AnxietyAfterStroke() {
             </p>
             <div className="mb-5">
               {[
-                { point: "Intake", value: "~70/100", note: "Distress and threat activation" },
-                { point: "Close of engagement", value: "~15/100", note: "" },
-                { point: "Post-pause follow-up", value: "~10–15/100", note: "After subsequent high-stress events" },
+                { point: "Intake", value: "approximately 70/100", note: "Distress and threat activation" },
+                { point: "Close of engagement", value: "approximately 15/100", note: "" },
+                { point: "Post-pause follow-up", value: "approximately 10–15/100", note: "After subsequent high-stress events" },
               ].map((row) => (
                 <div key={row.point} className="border-b border-border-light py-3 flex flex-wrap gap-4 items-baseline">
                   <span className="text-xs uppercase tracking-widest text-muted-light w-44 shrink-0">{row.point}</span>
@@ -267,17 +258,21 @@ export default function AnxietyAfterStroke() {
             <h2 className="font-serif text-2xl lg:text-3xl font-light text-ink mb-5">What this case suggests</h2>
             <div className="space-y-4">
               <p className="text-base text-ink-light leading-relaxed">
-                The credibility of this case rests not on the practitioner estimate but
-                on what happened after the engagement closed. Two objectively difficult
-                events arrived during the post-engagement pause. Neither produced the
-                collapse that had previously been predictable.
+                This case suggests that internal catastrophic anticipation can remain
+                active after the external medical danger has passed. Physical recovery
+                and medical reassurance did not, on their own, alter the internal pattern.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
-                This case suggests the catastrophic anticipation pattern may have shifted
-                in a durable way. It does not prove a mechanism. It records an outcome:
-                the same person who arrived with a catastrophic future-collapse frame
-                navigated subsequent high-stress real-world events stably, and found new
-                work.
+                It also suggests that when that pattern is reduced, the person may
+                navigate later real-world shocks — a layoff and heart surgery — without
+                the same collapse response. Two objectively difficult events arrived
+                during the post-engagement pause; neither produced the collapse that had
+                previously been predictable.
+              </p>
+              <p className="text-base text-ink-light leading-relaxed">
+                This is a single case. It does not prove a mechanism or a general effect.
+                It records an outcome: the same person who arrived with a catastrophic
+                future-collapse frame later navigated objectively difficult events stably.
               </p>
             </div>
           </div>
@@ -292,8 +287,8 @@ export default function AnxietyAfterStroke() {
             <div className="space-y-3">
               {[
                 "Anonymized practitioner record. The client is not identified in any way.",
-                "No formal tracker was used. The severity estimates are retrospective practitioner observations, not validated measurements.",
-                "This is not a medical claim about stroke, neurological recovery, or cardiac conditions. The work addressed emotional and anticipatory activation only.",
+                "No formal tracker was used. The severity estimates are retrospective practitioner observations, not validated measurements. They should not be cited as clinical scores.",
+                "This is not a medical claim about stroke, neurological recovery, heart surgery, or cardiac conditions. The work addressed emotional and anticipatory activation only.",
                 "The medical conditions were treated medically. The subsequent events were navigated — they were not prevented.",
                 "Single case. Results are not representative of all clients or presenting situations.",
                 "Not a controlled study. There was no control group and no comparison condition.",

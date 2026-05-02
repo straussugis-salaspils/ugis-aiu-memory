@@ -15,7 +15,9 @@ export default function Anxiety() {
         "Most people who find this page have worked on it. Sometimes for years. Therapy that was real and useful. Insights that are genuinely theirs — where it came from, what shaped it, why it makes sense in context. The pattern can be described with more precision than most people who haven't lived inside it.",
         "It is still there in the morning.",
         "That is not a failure of understanding. Understanding the anxiety and switching off the anxiety are two different kinds of work. This is relevant to the gap between them.",
+        "For people whose anxiety has been understood, worked on, explained — and still keeps activating.",
       ]}
+      safetyNote="If anxiety symptoms are new, severe, medically unexplained, or connected to medication, substances, or health changes, those causes should be assessed first. This page is about recurring anxiety patterns that continue after the person already understands the situation."
       whatItLooksLike={[
         "Activation that is present before the day has offered a clear reason for it. Chest, stomach, jaw — already engaged.",
         "A mental current that runs in the background. What might happen. How situations might develop. The analysis continues past the point where it produces anything useful.",
@@ -47,10 +49,11 @@ export default function Anxiety() {
         attribution: "Irina Sennikova",
         cta: { label: "Full documentation on the Evidence page", href: "/evidence" },
       }}
+      proofLabel="Reported individual outcome"
       ctas={{
         closing: "If this is familiar — understanding solid, response still active — the next step is understanding how the method works.",
-        primary: { label: "How the method works", href: "/the-method" },
-        secondary: { label: "See the Evidence", href: "/evidence" },
+        primary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+        secondary: { label: "How the method works", href: "/the-method" },
       }}
     />
   );

@@ -1,9 +1,10 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Button from "@/components/ui/Button";
+import CaseSummary from "@/components/blocks/CaseSummary";
 
 export const metadata: Metadata = {
-  title: "Senior Institutional Leader Under Multiple Crises | Evidence",
+  title: "Senior Organizational Leader Under Multiple Crises | Evidence",
   description:
     "An anonymized practitioner case. Function returned while external crises remained unresolved. Sleep restored, work capacity recovered, concurrent pressures navigated from a stable baseline.",
 };
@@ -23,43 +24,17 @@ export default function InstitutionalLeader() {
               <span>Case record</span>
             </p>
             <h1 className="font-serif text-5xl lg:text-6xl font-light text-deep-text leading-tight tracking-display mb-6">
-              Senior Institutional Leader Under Multiple Crises
+              Senior Organizational Leader Under Multiple Crises
             </h1>
             <p className="text-base text-deep-muted leading-relaxed max-w-2xl mb-4">
-              An anonymized practitioner case in which a senior leader under multiple
-              simultaneous pressures returned to stable work functioning and consistent
-              sleep. The external pressures remained largely unresolved throughout.
+              An anonymized practitioner case. Function returned while the external
+              crisis remained unresolved — a senior leader moved from functional collapse
+              to stable work capacity, restored sleep, and a lower internal load.
             </p>
             <p className="text-sm text-deep-muted/70 leading-relaxed max-w-2xl">
               Retrospective practitioner estimate. No formal tracker. Anonymized
               practitioner record. Not a controlled study.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* CASE SUMMARY — 4 rows */}
-      <section className="py-14 lg:py-16 bg-surface">
-        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
-          <p className="text-xs uppercase tracking-widest text-accent mb-6">Case summary</p>
-          <div className="max-w-3xl overflow-x-auto">
-            <table className="w-full text-sm border-collapse">
-              <tbody>
-                {[
-                  ["Evidence type", "Retrospective practitioner estimate. Anonymized practitioner record. No formal tracker."],
-                  ["Starting point", "Approximately 60/100 distress and functional collapse."],
-                  ["End point", "Approximately 10/100 by close of engagement and informal four-month review."],
-                  ["Functional outcome", "Sleep restored. Work capacity returned. Concurrent pressures navigated from a stable baseline."],
-                ].map(([label, value]) => (
-                  <tr key={label as string} className="border-b border-border-light">
-                    <td className="py-3 pr-6 text-xs uppercase tracking-widest text-muted-light align-top w-44">
-                      {label}
-                    </td>
-                    <td className="py-3 text-ink-light leading-relaxed">{value}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
           </div>
         </div>
       </section>
@@ -80,10 +55,23 @@ export default function InstitutionalLeader() {
               <p className="text-base text-ink-light leading-relaxed">
                 Work capacity returned. Sleep restored. Primary external situation accepted.
                 Concurrent pressures navigated from a stable baseline. External situation
-                had not resolved.
+                had not changed.
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* CASE SUMMARY — 4 rows */}
+      <section className="py-14 lg:py-16 bg-surface">
+        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+          <p className="text-xs uppercase tracking-widest text-accent mb-6">Case summary</p>
+          <CaseSummary
+            evidenceType="Retrospective practitioner estimate. Anonymized practitioner record. No formal tracker."
+            startingPoint="Approximately 60/100 distress and functional collapse."
+            endPoint="Approximately 10/100 by close of engagement and informal four-month review."
+            functionalOutcome="Sleep restored. Work capacity returned. Concurrent pressures navigated from a stable baseline."
+          />
         </div>
       </section>
 
@@ -210,9 +198,9 @@ export default function InstitutionalLeader() {
             </p>
             <div className="mb-5">
               {[
-                { point: "Intake", value: "~60/100", note: "Distress and functional collapse" },
-                { point: "Close of engagement", value: "~10/100", note: "" },
-                { point: "Four-month review", value: "~10/100", note: "Sustained" },
+                { point: "Intake", value: "approximately 60/100", note: "Distress and functional collapse" },
+                { point: "Close of engagement", value: "approximately 10/100", note: "" },
+                { point: "Four-month review", value: "approximately 10/100", note: "Sustained" },
               ].map((row) => (
                 <div key={row.point} className="border-b border-border-light py-3 flex flex-wrap gap-4 items-baseline">
                   <span className="text-xs uppercase tracking-widest text-muted-light w-44 shrink-0">{row.point}</span>

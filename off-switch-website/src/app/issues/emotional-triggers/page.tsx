@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import IssuePageLayout from "@/components/blocks/IssuePageLayout";
 
 export const metadata: Metadata = {
@@ -8,6 +9,7 @@ export const metadata: Metadata = {
 
 export default function EmotionalTriggers() {
   return (
+    <>
     <IssuePageLayout
       h1="Recurring Triggers"
       intro={[
@@ -28,13 +30,15 @@ export default function EmotionalTriggers() {
         heading: "What the reaction is drawing from",
         paragraphs: [
           "The resemblance doesn't have to be exact. A particular tone, a familiar dynamic — and the old response fires. It's the match that lights something older.",
-          "Understanding this is real and often genuinely valuable. But naming it doesn't switch it off. Until what is underneath changes, the response keeps coming — regardless of how clearly the pattern is understood.",
+          "What the present moment is matching can be specific source material: an earlier experience, a relational dynamic, an anticipated rejection or conflict, a body sensation, or an unfinished emotional charge. The cue does not need to look like the original — it needs to resemble it closely enough for the system to respond.",
+          "Understanding this is real and often genuinely valuable. The insight is not the problem. The reaction is not being produced by a lack of insight — it is being produced by source material that still carries activation.",
+          "Until that source material changes, the reaction keeps arriving when the cue lands, even when the person can name the pattern accurately.",
         ],
       }}
       methodSection={{
         heading: "What the method works on",
         paragraphs: [
-          "The method works directly on what the trigger traces back to — the specific past experiences the response is drawing from. As the activation on those experiences is worked down, the pattern-match response to present-day triggers reduces.",
+          "The method works directly on what the trigger traces back to — the specific source material the trigger is drawing from: earlier experiences, relational patterns, anticipated responses, body sensations, or unfinished emotional charge. As the activation on that material is worked down, the pattern-match response to present-day triggers reduces.",
           "This is not about developing better responses at the moment of triggering. It is not impulse control or pausing before reacting. It is about working back to what the trigger is actually drawing from — until it no longer carries the activation that drives the reaction.",
         ],
       }}
@@ -51,5 +55,26 @@ export default function EmotionalTriggers() {
         secondary: { label: "How the method works", href: "/the-method" },
       }}
     />
+    <section className="py-6 lg:py-8 bg-surface">
+      <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+        <div className="max-w-3xl border-t border-border pt-6 space-y-3">
+          <p className="text-sm text-muted leading-relaxed">
+            If the trigger becomes sudden emotional intensity,{" "}
+            <Link href="/issues/when-emotions-take-over" className="text-accent hover:text-accent-dim transition-colors">
+              When Emotions Take Over
+            </Link>{" "}
+            may be more specific.
+          </p>
+          <p className="text-sm text-muted leading-relaxed">
+            If it turns into repeated mental loops,{" "}
+            <Link href="/issues/overthinking" className="text-accent hover:text-accent-dim transition-colors">
+              Overthinking
+            </Link>{" "}
+            may be more specific.
+          </p>
+        </div>
+      </div>
+    </section>
+    </>
   );
 }

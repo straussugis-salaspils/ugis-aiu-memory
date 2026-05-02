@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Button from "@/components/ui/Button";
 import { TestimonialCard } from "@/components/blocks/TestimonialCard";
 import CTABand from "@/components/blocks/CTABand";
@@ -6,7 +6,7 @@ import CTABand from "@/components/blocks/CTABand";
 export const metadata: Metadata = {
   title: "1:1 Work",
   description:
-    "Ugis Strauss delivers the Off-Switch Method in structured 1:1 engagements. A defined sequence of phases across several months, with a clear endpoint.",
+    "Ugis Strauss delivers the Off-Switch Method in structured 1:1 engagements. Private work usually runs as a structured 12-session engagement over 3–4 months, with a clear endpoint.",
 };
 
 export default function OneToOne() {
@@ -21,9 +21,8 @@ export default function OneToOne() {
             </h1>
             <p className="text-base text-deep-muted leading-relaxed max-w-2xl">
               Ugis Strauss delivers the Off-Switch Method in structured 1:1 engagements.
-              The work follows a defined sequence of phases across several months, with most
-              of the progress happening in daily practice between sessions. It has a
-              beginning and an end.
+              Private work usually runs as a structured 12-session engagement over 3–4
+              months, with daily practice between sessions. It has a beginning and an end.
             </p>
           </div>
         </div>
@@ -100,6 +99,10 @@ export default function OneToOne() {
               />
             </div>
 
+            <p className="text-base text-ink-light leading-relaxed mb-6">
+              If a pattern above lands close, a fit conversation is the right next step.
+            </p>
+
             <Button href="/who-this-is-for" variant="ghost" size="sm">
               Dealing with a specific pattern → Who This Is For
             </Button>
@@ -110,20 +113,20 @@ export default function OneToOne() {
       {/* 1:1 PROCESS FLOW */}
       <section className="py-16 lg:py-20 bg-deep">
         <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
-          <p className="text-xs uppercase tracking-widest text-accent-dim mb-6">
+          <h2 className="font-serif text-3xl lg:text-4xl font-light text-deep-text mb-8 tracking-display">
             How the engagement runs
-          </p>
+          </h2>
           <div className="grid grid-cols-1 sm:grid-cols-5 gap-px bg-deep-border max-w-5xl">
             {[
               { step: "01", label: "Initial conversation", desc: "45 minutes. Your situation. What you've tried. Whether this is a fit." },
               { step: "02", label: "Fit assessment", desc: "Clear picture of what the engagement involves and what it requires." },
-              { step: "03", label: "Private work", desc: "Three phases over several months. Most progress happens in daily practice between sessions." },
+              { step: "03", label: "Private work", desc: "Three phases, usually 12 sessions over 3–4 months. Most progress happens in daily practice between sessions." },
               { step: "04", label: "Tracking change", desc: "Symptom score is measured each session. Progress is tracked as a number, not left as a general impression." },
-              { step: "05", label: "Integration", desc: "Behavioral and structural work. Sessions become infrequent. The engagement closes when the work is done." },
+              { step: "05", label: "Integrate", desc: "Behavioral and structural work. Sessions become infrequent. The engagement closes when the work is done." },
             ].map((item) => (
-              <div key={item.step} className="bg-deep-surface p-6">
+              <div key={item.step} className="bg-deep-surface p-6 lg:p-8">
                 <p className="font-serif text-xs text-deep-muted mb-3">{item.step}</p>
-                <p className="text-base font-medium text-deep-text mb-2">{item.label}</p>
+                <p className="text-base font-medium text-deep-text mb-3">{item.label}</p>
                 <p className="text-sm text-deep-muted leading-[1.7]">{item.desc}</p>
               </div>
             ))}
@@ -144,30 +147,53 @@ export default function OneToOne() {
             </p>
             <div className="space-y-5 mb-8">
               <p className="text-base text-ink-light leading-relaxed">
-                The first phase works down accumulated emotional load — chronic stress, body
-                tension, future anxiety — to a level where deeper work is accessible without
-                destabilizing. The client learns the primary tool in Session 1 and uses it
-                daily from that point.
+                The Regulate phase works down accumulated emotional load — chronic stress,
+                body tension, future anxiety — to a level where deeper work is accessible
+                without destabilizing. The client learns the primary tool in Session 1
+                and uses it daily from that point.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
-                The second phase works through the full emotional history systematically —
-                not only the presenting situation, but the whole range of material that is
-                still carrying activation. This runs for several months of daily practice,
-                mostly between sessions.
+                The Repattern phase works through the full emotional history systematically
+                — not only the presenting situation, but the whole range of material that is
+                still carrying activation. This runs for approximately two months of daily
+                practice, mostly between sessions.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
-                The third phase addresses what remains after the emotional work: behavioral
-                patterns, structural habits, and ways of operating that are now visible as
-                the primary issue.
+                The Integrate phase addresses what remains after the emotional work:
+                behavioral patterns, structural habits, and ways of operating that are now
+                visible as the primary issue.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
                 Sessions become less frequent as the work progresses. The engagement closes
                 when the work is done.
               </p>
             </div>
+            <p className="text-base text-ink-light leading-relaxed mb-8">
+              The aim of private work is not endless discussion. Once the
+              technique is learned, individual targets can sometimes be worked
+              on in minutes; the full process provides the sequence, pacing,
+              tracking, and integration around that.
+            </p>
             <Button href="/the-method" variant="ghost" size="sm">
               Full detail on The Method page →
             </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* BY THE TIME THE WORK CLOSES */}
+      <section className="py-16 lg:py-20">
+        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+          <div className="max-w-3xl">
+            <h2 className="font-serif text-3xl lg:text-4xl font-light text-ink mb-6">
+              By the time the work closes
+            </h2>
+            <p className="text-base text-ink-light leading-relaxed">
+              The typical pattern at engagement close is: the presenting issue no longer
+              drives the person in the same way, sleep and recovery have returned, and
+              behavioral patterns that were previously masked by emotional load have become
+              visible and addressable. Sessions become infrequent. The engagement ends.
+            </p>
           </div>
         </div>
       </section>
@@ -194,7 +220,7 @@ export default function OneToOne() {
             <p className="text-base text-ink-light leading-relaxed mb-4">
               In the middle phase, the main workload is a structured review of personal
               history — at the client&rsquo;s own pace — until each area no longer
-              activates. This runs for approximately two months.
+              drives the same response. This runs for approximately two months.
             </p>
             <p className="text-base text-ink-light leading-relaxed">
               Clients who are not willing or able to practice daily between sessions are not

@@ -18,6 +18,7 @@ export default function Burnout() {
         "Burnout is not only being tired. It is what happens when pressure has continued for long enough that rest no longer fully restores capacity. The system has been running under demand for too long, and the normal return to energy, motivation, and clarity has started to break down.",
         "Tiredness resolves with rest. This doesn't. What has accumulated here is not addressed by sleep, time off, or doing less. It requires a different kind of work.",
       ]}
+      safetyNote="This page is not about medical exhaustion, major depression, emergency psychiatric risk, or a work situation that is still actively unsafe. Those require appropriate medical, psychological, organizational, or practical support. This page is about burnout patterns where the person has rested, reduced pressure, or stepped away, yet the internal load and reduced capacity continue."
       whatItLooksLike={[
         "Fatigue that is not explained by recent workload and does not resolve with adequate rest.",
         "Difficulty concentrating or making decisions. Not a cognitive problem. A load problem.",
@@ -26,7 +27,7 @@ export default function Burnout() {
         "Looking functional from the outside for longer than you feel functional on the inside.",
         "Emotional blunting alongside moments of acute fragility. Numb underneath and thin-skinned at the surface. Tired and still wired at the same time.",
         "Patience shorter. Capacity smaller. Snapping at people who don't deserve it, for reasons that wouldn't have registered before.",
-        "Time off that helped temporarily. Rest that felt like recovery theatre — going through the motions without actually recovering.",
+        "Time off that helped temporarily. Rest that looks like recovery from the outside but does not restore real capacity.",
         "Anxiety underneath the depletion. The depletion looks like numbness. Underneath it, the activation is often still high.",
         "Having taken real steps — time away, reduced workload, better sleep — with limited or temporary effect.",
       ]}
@@ -35,6 +36,7 @@ export default function Burnout() {
         paragraphs: [
           "Sustained pressure generates emotional and physiological load. When that load is not cleared between cycles — when each demanding period adds to what was already present — it accumulates. Over years, it reaches a point where genuine rest is no longer accessible, even when the external demands reduce. Accumulated load does not clear on its own.",
           "Rest helps at the margins. It does not clear what has accumulated. That is why recovery keeps not happening.",
+          "If the external pressure is still continuing, the conditions themselves may also need to change; the method does not replace necessary workplace, medical, or practical decisions.",
         ],
       }}
       methodSection={{
@@ -52,11 +54,12 @@ export default function Burnout() {
         context: "anonymized",
         cta: { label: "Full case and documentation on the Evidence page", href: "/evidence" },
       }}
+      proofLabel="Reported individual outcome"
       ctas={{
         closing:
           "If this is familiar — rest not restoring, capacity reduced, recovery not happening — the mechanism explanation is the right starting point.",
-        primary: { label: "How the method works", href: "/the-method" },
-        secondary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+        primary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+        secondary: { label: "How the method works", href: "/the-method" },
       }}
     />
     <section className="py-6 lg:py-8 bg-surface">

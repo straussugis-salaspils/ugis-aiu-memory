@@ -49,7 +49,7 @@ const outcomeSummary = [
     hrefLabel: "Ukraine Project →",
   },
   {
-    case: "Senior institutional leader under multiple crises",
+    case: "Senior organizational leader under multiple crises",
     before: "~60/100 distress",
     after: "~10/100",
     changed: "Sleep restored, work capacity returned, divorce situation accepted",
@@ -80,7 +80,7 @@ const outcomeSummary = [
     case: "Complex PTSD and burnout",
     before: "Tracker score 72",
     after: "Tracker score 7",
-    changed: "Large reduction in PTSD and burnout pattern",
+    changed: "Tracker score 72 → 7. Work boundaries re-established. Practical and financial life resumed. Close relationships reopened.",
     type: "Client-maintained tracker",
     href: "/evidence/complex-ptsd-burnout",
     hrefLabel: "Full case →",
@@ -112,7 +112,7 @@ const caseCards = [
     active: true,
   },
   {
-    title: "Senior Institutional Leader Under Multiple Crises",
+    title: "Senior organizational leader under multiple crises",
     proof: "Function returned while external crises remained unresolved.",
     metric: "~60 → ~10",
     metricNote: "Retrospective practitioner estimate, 0–100",
@@ -149,6 +149,13 @@ export default function Evidence() {
               The evidence includes field application data, anonymized individual case
               outcomes, participant reports, and practitioner uptake.
             </p>
+            <p className="text-base text-deep-muted leading-relaxed max-w-2xl mb-4">
+              Across measured cohorts and individual cases, the documented changes are
+              typically symptom reductions on structured trackers and functional
+              restorations: sleep restored, work capacity returned, panic patterns no
+              longer firing in the same way, driving range expanded, leadership function
+              returned under unchanged external pressure.
+            </p>
             <p className="text-base text-deep-muted leading-relaxed max-w-2xl">
               This is not presented as a peer-reviewed clinical trial. It is presented as
               field evidence and anonymized practitioner case evidence. That distinction
@@ -163,11 +170,11 @@ export default function Evidence() {
         <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
 
           {/* Ukraine primary metric block */}
-          <p className="text-xs uppercase tracking-widest text-accent mb-6">
+          <h2 className="font-serif text-3xl lg:text-4xl font-light text-ink mb-6">
             Evidence at a glance
-          </p>
-          <div className="border-2 border-accent bg-deep max-w-4xl mb-12">
-            <div className="p-8 lg:p-10">
+          </h2>
+          <div className="border border-accent bg-deep max-w-4xl">
+            <div className="p-6 lg:p-8">
               <p className="text-xs uppercase tracking-widest text-accent mb-4">
                 Field application — Ukraine 2022
               </p>
@@ -179,7 +186,7 @@ export default function Evidence() {
                   { value: "20", label: "clinicians trained" },
                 ].map((s) => (
                   <div key={s.label}>
-                    <p className="font-serif text-3xl lg:text-4xl font-light text-accent-dim tracking-display mb-1">
+                    <p className="font-serif text-2xl lg:text-3xl font-light text-accent-dim tracking-display mb-1">
                       {s.value}
                     </p>
                     <p className="text-sm text-deep-muted leading-snug">{s.label}</p>
@@ -190,21 +197,6 @@ export default function Evidence() {
                 Pre/post measurement across multiple cohorts. Results sustained at
                 one-month follow-up. Field data — not a controlled trial.
               </p>
-            </div>
-          </div>
-
-          {/* Evidence categories */}
-          <div className="max-w-4xl">
-            <p className="text-sm text-muted leading-relaxed mb-5">
-              Evidence on this page falls into five categories:
-            </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-              {evidenceCategories.map((cat) => (
-                <div key={cat.title} className="border border-border p-5 bg-white">
-                  <p className="text-sm font-medium text-ink mb-2">{cat.title}</p>
-                  <p className="text-sm text-muted leading-relaxed">{cat.description}</p>
-                </div>
-              ))}
             </div>
           </div>
         </div>
@@ -221,85 +213,83 @@ export default function Evidence() {
             record for each case for the tracking method and limitations.
           </p>
 
-          {/* Desktop table */}
-          <div className="hidden md:block overflow-x-auto">
-            <table className="w-full text-sm border-collapse">
-              <thead>
-                <tr className="border-b border-border">
-                  <th className="text-left py-3 pr-5 text-xs uppercase tracking-widest text-muted-light font-normal w-52">
-                    Case
-                  </th>
-                  <th className="text-left py-3 pr-5 text-xs uppercase tracking-widest text-muted-light font-normal">
-                    Before
-                  </th>
-                  <th className="text-left py-3 pr-5 text-xs uppercase tracking-widest text-muted-light font-normal">
-                    After
-                  </th>
-                  <th className="text-left py-3 pr-5 text-xs uppercase tracking-widest text-muted-light font-normal">
-                    What changed
-                  </th>
-                  <th className="text-left py-3 pr-5 text-xs uppercase tracking-widest text-muted-light font-normal">
-                    Evidence type
-                  </th>
-                  <th className="text-left py-3 text-xs uppercase tracking-widest text-muted-light font-normal">
-                    Record
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                {outcomeSummary.map((row) => (
-                  <tr key={row.case} className="border-b border-border-light">
-                    <td className="py-4 pr-5 text-ink-light font-medium align-top">
-                      {row.case}
-                    </td>
-                    <td className="py-4 pr-5 font-medium text-ink-light align-top">{row.before}</td>
-                    <td className="py-4 pr-5 font-medium text-accent align-top">
-                      {row.after}
-                    </td>
-                    <td className="py-4 pr-5 text-muted align-top">{row.changed}</td>
-                    <td className="py-4 pr-5 text-muted align-top">{row.type}</td>
-                    <td className="py-4 align-top">
-                      {row.href ? (
-                        <Link
-                          href={row.href}
-                          className="text-sm text-accent hover:text-accent-dim transition-colors whitespace-nowrap"
-                        >
-                          {row.hrefLabel}
-                        </Link>
-                      ) : (
-                        <span className="text-sm text-muted-light">Coming soon</span>
-                      )}
-                    </td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-
-          {/* Mobile stacked cards */}
-          <div className="md:hidden space-y-4">
-            {outcomeSummary.map((row) => (
-              <div key={row.case} className="border border-border bg-white p-5">
-                <p className="text-sm font-medium text-ink mb-1">{row.case}</p>
-                <p className="text-xs text-muted-light mb-3">{row.type}</p>
-                <div className="flex items-baseline gap-2 mb-3">
-                  <span className="text-sm text-muted">{row.before}</span>
-                  <span className="text-accent text-xs">→</span>
-                  <span className="text-sm font-medium text-accent">{row.after}</span>
+          {/* Case-record strips */}
+          <div className="space-y-4">
+            {outcomeSummary.map((row) => {
+              const stripInner = (
+                <>
+                  <div className="grid md:grid-cols-[1fr_auto] gap-5 md:gap-10">
+                    <div className="min-w-0">
+                      <h3 className="font-serif text-xl lg:text-2xl font-light text-ink leading-snug mb-3 group-hover:text-accent group-focus-visible:text-accent transition-colors">
+                        {row.case}
+                      </h3>
+                      <p className="text-base text-ink-light leading-relaxed">
+                        {row.changed}
+                      </p>
+                    </div>
+                    <div className="md:min-w-[200px] md:text-right">
+                      <p className="text-[10px] uppercase tracking-widest text-muted-light mb-1">
+                        Before
+                      </p>
+                      <p className="font-serif text-lg font-light text-ink-light tabular-nums leading-snug mb-4">
+                        {row.before}
+                      </p>
+                      <p className="text-[10px] uppercase tracking-widest text-muted-light mb-1">
+                        After
+                      </p>
+                      <p className="font-serif text-lg font-light text-accent tabular-nums leading-snug">
+                        {row.after}
+                      </p>
+                    </div>
+                  </div>
+                  <div className="mt-6 pt-4 border-t border-border-light flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+                    <p className="text-xs text-muted-light">{row.type}</p>
+                    {row.href ? (
+                      <span className="text-sm text-accent group-hover:text-accent-dim group-focus-visible:text-accent-dim transition-colors inline-flex items-center gap-1.5">
+                        {row.hrefLabel}
+                      </span>
+                    ) : (
+                      <span className="text-sm text-muted-light">Full record coming soon</span>
+                    )}
+                  </div>
+                </>
+              );
+              return row.href ? (
+                <Link
+                  key={row.case}
+                  href={row.href}
+                  className="card-hover group block border border-border bg-white p-6 lg:p-8"
+                >
+                  {stripInner}
+                </Link>
+              ) : (
+                <div key={row.case} className="border border-border bg-white p-6 lg:p-8">
+                  {stripInner}
                 </div>
-                <p className="text-sm text-muted leading-relaxed mb-3">{row.changed}</p>
-                {row.href ? (
-                  <Link
-                    href={row.href}
-                    className="text-sm text-accent hover:text-accent-dim transition-colors"
-                  >
-                    {row.hrefLabel}
-                  </Link>
-                ) : (
-                  <span className="text-sm text-muted-light">Coming soon</span>
-                )}
-              </div>
-            ))}
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* EVIDENCE CATEGORIES */}
+      <section className="py-16 lg:py-20">
+        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+          <div className="max-w-4xl">
+            <h2 className="font-serif text-3xl lg:text-4xl font-light text-ink mb-3">
+              Evidence types on this page
+            </h2>
+            <p className="text-sm text-muted leading-relaxed mb-8 max-w-2xl">
+              The evidence on this page falls into five categories.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {evidenceCategories.map((cat) => (
+                <div key={cat.title} className="border border-border p-5 bg-white">
+                  <p className="text-sm font-medium text-ink mb-2">{cat.title}</p>
+                  <p className="text-sm text-muted leading-relaxed">{cat.description}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -320,8 +310,9 @@ export default function Evidence() {
               In March 2022, two weeks after Russia&rsquo;s full invasion of Ukraine, a
               free online program was launched for Ukrainians experiencing war trauma. It
               ran for six months across six cohort groups — entirely online, in Russian,
-              at no cost. Total enrollment: approximately 7,000 participants. 80% were
-              inside Ukraine during active hostilities. 20% were refugees abroad.
+              at no cost. Total enrollment: approximately 7,000 participants. Around 80%
+              were inside Ukraine during active hostilities. Around 20% were refugees
+              abroad.
             </p>
             <p className="text-base text-ink-light leading-relaxed">
               PTSD symptoms were measured using a structured 21-item scale (maximum score
@@ -332,34 +323,33 @@ export default function Evidence() {
             </p>
           </div>
 
-          {/* Data table */}
-          <div className="overflow-x-auto mb-6">
-            <table className="w-full text-sm border-collapse max-w-3xl">
-              <thead>
-                <tr className="border-b border-border">
-                  <th className="text-left py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Cohort</th>
-                  <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Pre-course</th>
-                  <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">End of program</th>
-                  <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Reduction</th>
-                  <th className="text-right py-3 text-xs uppercase tracking-widest text-muted-light font-normal">4-week follow-up</th>
-                </tr>
-              </thead>
-              <tbody>
-                {[
-                  { cohort: "Group 3", pre: "53.1", end: "21.5", reduction: "60%", followUp: "—" },
-                  { cohort: "Group 4", pre: "62.7", end: "36.4", reduction: "42%", followUp: "34.9 (44%)" },
-                  { cohort: "Group 5", pre: "69.2", end: "39.6", reduction: "43%", followUp: "37.2 (46%)" },
-                ].map((row) => (
-                  <tr key={row.cohort} className="border-b border-border-light">
-                    <td className="py-3 pr-6 text-ink-light">{row.cohort}</td>
-                    <td className="py-3 pr-6 text-right text-muted">{row.pre}</td>
-                    <td className="py-3 pr-6 text-right text-muted">{row.end}</td>
-                    <td className="py-3 pr-6 text-right font-medium text-accent">{row.reduction}</td>
-                    <td className="py-3 text-right text-muted">{row.followUp}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          {/* Cohort cards */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mb-6">
+            {[
+              { cohort: "Group 3", pre: "53.1", end: "21.5", reduction: "60%", followUp: "—" },
+              { cohort: "Group 4", pre: "62.7", end: "36.4", reduction: "42%", followUp: "34.9 (44%)" },
+              { cohort: "Group 5", pre: "69.2", end: "39.6", reduction: "43%", followUp: "37.2 (46%)" },
+            ].map((row) => (
+              <div key={row.cohort} className="border border-border bg-white p-6 lg:p-8">
+                <p className="text-xs uppercase tracking-widest text-muted-light mb-1.5">Cohort</p>
+                <h3 className="font-serif text-xl font-light text-ink mb-6">{row.cohort}</h3>
+
+                <p className="text-[10px] uppercase tracking-widest text-muted-light mb-2">Reduction</p>
+                <p className="font-serif text-4xl lg:text-5xl font-light text-accent tabular-nums leading-none">
+                  {row.reduction}
+                </p>
+
+                <div className="mt-6 pt-5 border-t border-border-light space-y-2 text-sm text-muted leading-relaxed">
+                  <p>
+                    Pre-course <span className="text-ink-light tabular-nums">{row.pre}</span>{" "}
+                    → End <span className="text-ink-light tabular-nums">{row.end}</span>
+                  </p>
+                  <p>
+                    Follow-up: <span className="text-ink-light tabular-nums">{row.followUp}</span>
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
 
           <div className="bg-surface border border-border p-5 max-w-3xl mb-6">
@@ -398,42 +388,55 @@ export default function Evidence() {
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 max-w-4xl">
-            {caseCards.map((c) => (
-              <div
-                key={c.title}
-                className={`border bg-white p-7 flex flex-col ${c.active ? "border-accent" : "border-border"}`}
-              >
-                {c.active && (
-                  <p className="text-xs uppercase tracking-widest text-accent mb-3">
-                    Full record available
+            {caseCards.map((c) => {
+              const cardInner = (
+                <>
+                  {c.active && (
+                    <p className="text-xs uppercase tracking-widest text-accent mb-3">
+                      Full record available
+                    </p>
+                  )}
+                  <h3 className="font-serif text-xl font-light text-ink leading-snug mb-2 group-hover:text-accent group-focus-visible:text-accent transition-colors">
+                    {c.title}
+                  </h3>
+                  <p className="text-sm text-muted italic leading-relaxed mb-5 flex-1">
+                    {c.proof}
                   </p>
-                )}
-                <h3 className="font-serif text-xl font-light text-ink leading-snug mb-2">
-                  {c.title}
-                </h3>
-                <p className="text-sm text-muted italic leading-relaxed mb-5 flex-1">
-                  {c.proof}
-                </p>
-                <div className="border-t border-border pt-4 mb-4">
-                  <p className="font-serif text-2xl font-light text-ink mb-0.5">
-                    {c.metric}
-                  </p>
-                  <p className="text-xs text-muted-light leading-snug">{c.metricNote}</p>
+                  <div className="border-t border-border pt-4 mb-4">
+                    <p className="font-serif text-2xl font-light text-ink mb-0.5">
+                      {c.metric}
+                    </p>
+                    <p className="text-xs text-muted-light leading-snug">{c.metricNote}</p>
+                  </div>
+                  <p className="text-sm text-ink-light leading-relaxed mb-5">{c.outcome}</p>
+                  <p className="text-xs text-muted-light mb-4">{c.type}</p>
+                  {c.href ? (
+                    <span className="text-sm text-accent group-hover:text-accent-dim group-focus-visible:text-accent-dim transition-colors inline-flex items-center gap-1.5">
+                      Full case record
+                      <span className="transition-transform group-hover:translate-x-0.5 group-focus-visible:translate-x-0.5">→</span>
+                    </span>
+                  ) : (
+                    <span className="text-sm text-muted-light">Full record coming soon</span>
+                  )}
+                </>
+              );
+              return c.href ? (
+                <Link
+                  key={c.title}
+                  href={c.href}
+                  className="card-hover group border border-border bg-white p-7 flex flex-col"
+                >
+                  {cardInner}
+                </Link>
+              ) : (
+                <div
+                  key={c.title}
+                  className="border border-border bg-white p-7 flex flex-col"
+                >
+                  {cardInner}
                 </div>
-                <p className="text-sm text-ink-light leading-relaxed mb-5">{c.outcome}</p>
-                <p className="text-xs text-muted-light mb-4">{c.type}</p>
-                {c.href ? (
-                  <Link
-                    href={c.href}
-                    className="text-sm text-accent hover:text-accent-dim transition-colors"
-                  >
-                    Full case record →
-                  </Link>
-                ) : (
-                  <span className="text-sm text-muted-light">Full record coming soon</span>
-                )}
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </section>

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Button from "@/components/ui/Button";
 import { TestimonialGrid } from "@/components/blocks/TestimonialCard";
 import CTABand from "@/components/blocks/CTABand";
@@ -16,8 +16,10 @@ export default function UkraineProject() {
       <section className="pt-20 pb-16 lg:pt-28 lg:pb-24 grain">
         <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
           <div className="max-w-3xl">
-            <p className="text-xs uppercase tracking-widest text-accent-dim mb-4">
-              Field Application 2022
+            <p className="text-xs uppercase tracking-widest text-deep-muted mb-4">
+              <span>Field Application</span>
+              <span className="mx-2 text-deep-muted/40">·</span>
+              <span>2022</span>
             </p>
             <h1 className="font-serif text-5xl lg:text-6xl font-light text-deep-text leading-tight tracking-display mb-6">
               Ukraine Project
@@ -32,7 +34,7 @@ export default function UkraineProject() {
               Average PTSD symptom reduction of 42–60% at program completion. Results
               sustained at one-month follow-up.
             </p>
-            <Button href="/for-institutions" variant="ghost-light" size="md">
+            <Button href="/for-organizations" variant="ghost-light" size="md">
               For Organizations →
             </Button>
           </div>
@@ -133,48 +135,48 @@ export default function UkraineProject() {
               weeks after program completion.
             </p>
 
-            <div className="overflow-x-auto mb-8">
-              <table className="w-full text-sm border-collapse">
-                <thead>
-                  <tr className="border-b border-border">
-                    <th className="text-left py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Cohort</th>
-                    <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Pre-course</th>
-                    <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">End of program</th>
-                    <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Reduction</th>
-                    <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">4-week follow-up</th>
-                    <th className="text-right py-3 text-xs uppercase tracking-widest text-muted-light font-normal">Follow-up change</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    { g: "Group 3", pre: "53.1", end: "21.5", red: "60%", fu: "—", fuc: "—" },
-                    { g: "Group 4", pre: "62.7", end: "36.4", red: "42%", fu: "34.9", fuc: "44%" },
-                    { g: "Group 5", pre: "69.2", end: "39.6", red: "43%", fu: "37.2", fuc: "46%" },
-                  ].map((r) => (
-                    <tr key={r.g} className="border-b border-border-light">
-                      <td className="py-3 pr-6 text-ink-light">{r.g}</td>
-                      <td className="py-3 pr-6 text-right text-muted">{r.pre}</td>
-                      <td className="py-3 pr-6 text-right text-muted">{r.end}</td>
-                      <td className="py-3 pr-6 text-right font-medium text-accent">{r.red}</td>
-                      <td className="py-3 pr-6 text-right text-muted">{r.fu}</td>
-                      <td className="py-3 text-right text-muted">{r.fuc}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+              {[
+                { g: "Group 3", pre: "53.1", end: "21.5", red: "60%", fu: "—", fuc: "—" },
+                { g: "Group 4", pre: "62.7", end: "36.4", red: "42%", fu: "34.9", fuc: "44%" },
+                { g: "Group 5", pre: "69.2", end: "39.6", red: "43%", fu: "37.2", fuc: "46%" },
+              ].map((r) => (
+                <div key={r.g} className="border border-border bg-white p-6 lg:p-8">
+                  <p className="text-xs uppercase tracking-widest text-muted-light mb-1.5">Cohort</p>
+                  <h3 className="font-serif text-xl font-light text-ink mb-6">{r.g}</h3>
+
+                  <p className="text-[10px] uppercase tracking-widest text-muted-light mb-2">Reduction</p>
+                  <p className="font-serif text-4xl lg:text-5xl font-light text-ink tabular-nums leading-none">
+                    {r.red}
+                  </p>
+
+                  <div className="mt-6 pt-5 border-t border-border-light space-y-2 text-sm text-muted leading-relaxed">
+                    <p>
+                      Pre-course <span className="text-ink-light tabular-nums">{r.pre}</span>{" "}
+                      → End <span className="text-ink-light tabular-nums">{r.end}</span>
+                    </p>
+                    <p>
+                      Follow-up: <span className="text-ink-light tabular-nums">{r.fu === "—" ? "—" : `${r.fu} (${r.fuc})`}</span>
+                    </p>
+                  </div>
+                </div>
+              ))}
             </div>
 
             <div className="bg-surface border border-border p-6">
               <p className="text-xs uppercase tracking-widest text-accent mb-3">
                 Methodology note
               </p>
-              <p className="text-sm text-muted leading-relaxed">
+              <p className="text-sm text-muted leading-relaxed mb-3">
                 The study population was participants who completed all six sessions —
                 approximately 30% of each cohort&rsquo;s enrollment, representing roughly
                 300–500 individuals across the measured groups. The 7,000 figure is total
-                enrollment across all six cohorts. Results were consistent across Groups 3,
-                4, and 5 and were sustained at one-month follow-up. This is field data, not
-                a controlled trial. There was no control group.
+                enrollment across all six cohorts.
+              </p>
+              <p className="text-sm text-muted leading-relaxed">
+                Results were consistent across Groups 3, 4, and 5 and were sustained at
+                one-month follow-up. This is field data, not a controlled trial. There was
+                no control group.
               </p>
             </div>
           </div>
@@ -257,15 +259,45 @@ export default function UkraineProject() {
               can produce at the organizational level.
             </p>
             <Button href="https://tally.so/r/441ZOd" variant="outline" size="md">
-              Send an institutional inquiry
+              Send an organizational inquiry
             </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* LIMITS AND HONESTY */}
+      <section className="py-16 lg:py-20">
+        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+          <div className="max-w-3xl">
+            <h2 className="font-serif text-3xl lg:text-4xl font-light text-ink mb-6">
+              Limits and honesty
+            </h2>
+            <p className="text-base text-ink-light leading-relaxed mb-4">
+              This is field application — a structured intervention deployed in real
+              conditions, not a controlled clinical trial.
+            </p>
+            <p className="text-base text-ink-light leading-relaxed mb-4">
+              The protocol was not randomized. There was no control group. Self-selected
+              participants enrolled and chose whether to complete the program. The results
+              have not been peer-reviewed.
+            </p>
+            <p className="text-base text-ink-light leading-relaxed mb-4">
+              The reduction figures shown reflect participants who completed all six
+              sessions — approximately 30% of each cohort&rsquo;s enrollment. They do not
+              describe outcomes for participants who dropped out or chose not to enroll.
+            </p>
+            <p className="text-base text-ink-light leading-relaxed">
+              Individual reports are not guarantees of similar outcomes for any specific
+              person. The Off-Switch Method is not a substitute for medical, psychiatric,
+              emergency, or crisis care.
+            </p>
           </div>
         </div>
       </section>
 
       <CTABand
         dark
-        primary={{ label: "For Organizations", href: "/for-institutions" }}
+        primary={{ label: "For Organizations", href: "/for-organizations" }}
         secondary={{ label: "See the Evidence", href: "/evidence" }}
       />
     </>

@@ -162,10 +162,10 @@ export default function WhoThisIsFor() {
                     <Link
                       key={issue.href}
                       href={issue.href}
-                      className="group flex flex-col border border-border hover:border-accent transition-colors duration-200 bg-white"
+                      className="group flex flex-col border border-border hover:border-accent focus-visible:border-accent focus-visible:outline-none transition-colors duration-200 bg-white"
                     >
-                      {/* Top accent bar — visible on hover */}
-                      <div className="h-0.5 bg-transparent group-hover:bg-accent transition-colors duration-200" />
+                      {/* Top accent bar — visible on hover/focus */}
+                      <div className="h-0.5 bg-transparent group-hover:bg-accent group-focus-visible:bg-accent transition-colors duration-200" />
 
                       <div className="p-8 lg:p-10 flex flex-col flex-1">
                         {/* Issue name — dominant heading */}

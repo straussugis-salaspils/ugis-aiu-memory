@@ -32,7 +32,8 @@ export default function StressAndOverload() {
         paragraphs: [
           "Normal stress rises and falls. The body meets a demand, responds, and returns to baseline. That is how it is designed to work.",
           "The problem begins when the load does not fully clear between cycles. When each demanding period adds to what was already present — because the previous load was not resolved before the next arrived. Over time, the system's baseline rises. What is present now includes what did not clear before.",
-          "At that point, the problem is no longer only the current workload. The system is already loaded before the next demand arrives. A normal request, decision, conflict, or deadline lands on top of existing charge. That is why the reaction can look disproportionate from the outside while feeling completely real from the inside. Rest helps at the margins. It does not clear what has accumulated. That is why reducing external pressure does not produce the return to neutral the person expects.",
+          "At that point, the problem is no longer only the current workload. The system is already loaded before the next demand arrives. A normal request, decision, conflict, or deadline lands on top of existing charge. That is why the reaction can look disproportionate from the outside while feeling completely real from the inside. Rest helps at the margins. It does not clear what has accumulated. That is why reducing external pressure may not produce the return to neutral the person expects.",
+          "If the external load is still objectively too high, practical workload, boundary, medical, or organizational changes may also be necessary; this work addresses the accumulated internal activation that remains even when the person already understands the pressure.",
         ],
       }}
       methodSection={{
@@ -52,11 +53,12 @@ export default function StressAndOverload() {
         context: "anonymized",
         cta: { label: "Full documentation on the Evidence page", href: "/evidence" },
       }}
+      proofLabel="Reported individual outcome"
       ctas={{
         closing:
-          "If this is familiar — pressure continuous, rest not restoring, the baseline not changing — the mechanism explanation is the right starting point.",
-        primary: { label: "How the method works", href: "/the-method" },
-        secondary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+          "If this is familiar — pressure continues, rest does not restore capacity, and the baseline does not change — start with the mechanism explanation or book a first conversation.",
+        primary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+        secondary: { label: "How the method works", href: "/the-method" },
       }}
     />
     <section className="py-6 lg:py-8 bg-surface">

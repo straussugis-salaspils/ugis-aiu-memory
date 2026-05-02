@@ -34,6 +34,9 @@ export default function PanicAttacks() {
                 Then the second problem begins: life between episodes. Monitoring. Avoidance. Checking exits. Scanning for early signs. The fear of the next attack becomes part of the pattern itself.
               </p>
             </div>
+            <p className="text-sm text-deep-muted leading-relaxed max-w-2xl mt-8 pt-6 border-t border-deep-border">
+              If symptoms are new, severe, unusual, or medically uncertain, medical causes should be ruled out first. This page is about recurring panic patterns after appropriate medical risk has been considered.
+            </p>
           </div>
         </div>
       </section>

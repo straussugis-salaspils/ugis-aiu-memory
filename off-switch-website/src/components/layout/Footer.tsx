@@ -5,7 +5,7 @@ const footerLinks = [
   { label: "Evidence", href: "/evidence" },
   { label: "Ukraine Project", href: "/ukraine-project" },
   { label: "1:1 Work", href: "/one-to-one" },
-  { label: "For Organizations", href: "/for-institutions" },
+  { label: "For Organizations", href: "/for-organizations" },
   { label: "About", href: "/about" },
 ];
 

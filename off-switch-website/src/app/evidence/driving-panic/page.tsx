@@ -1,6 +1,7 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Button from "@/components/ui/Button";
+import CaseSummary from "@/components/blocks/CaseSummary";
 
 export const metadata: Metadata = {
   title: "Driving Panic and Public Pressure Overload | Evidence",
@@ -27,7 +28,7 @@ export default function DrivingPanicCase() {
             </h1>
             <p className="text-base text-deep-muted leading-relaxed max-w-2xl mb-4">
               An anonymized practitioner case in which a client who could not drive more
-              than roughly five miles beyond the city boundary reduced a self-maintained
+              than roughly five miles beyond the city limits reduced a self-maintained
               anxiety tracker from 79 to 4 over 90 days, and gradually regained driving
               capacity including 15-, 100-, and 200-mile drives.
             </p>
@@ -39,32 +40,6 @@ export default function DrivingPanicCase() {
         </div>
       </section>
 
-      {/* CASE SUMMARY */}
-      <section className="py-14 lg:py-16 bg-surface">
-        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
-          <p className="text-xs uppercase tracking-widest text-accent mb-6">Case summary</p>
-          <div className="max-w-3xl overflow-x-auto">
-            <table className="w-full text-sm border-collapse">
-              <tbody>
-                {[
-                  ["Evidence type", "Client-maintained self-rated tracker. Anonymized practitioner record."],
-                  ["Starting point", "Tracker score 79/125."],
-                  ["End point", "Tracker score 4/125 at 90 days — approximately 95% reduction."],
-                  ["Functional outcome", "Driving range expanded from roughly five miles beyond the city boundary to 15-, 100-, and eventually 200-mile drives."],
-                ].map(([label, value]) => (
-                  <tr key={label as string} className="border-b border-border-light">
-                    <td className="py-3 pr-6 text-xs uppercase tracking-widest text-muted-light align-top w-44">
-                      {label}
-                    </td>
-                    <td className="py-3 text-ink-light leading-relaxed">{value}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
       {/* BEFORE / AFTER */}
       <section className="py-10 lg:py-12">
         <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
@@ -72,7 +47,7 @@ export default function DrivingPanicCase() {
             <div>
               <p className="text-sm font-medium text-ink mb-3">Before</p>
               <p className="text-base text-ink-light leading-relaxed">
-                Could not drive more than roughly five miles beyond the city boundary.
+                Could not drive more than roughly five miles beyond the city limits.
                 Panic while driving after an acute driving panic episode.
               </p>
             </div>
@@ -87,6 +62,19 @@ export default function DrivingPanicCase() {
         </div>
       </section>
 
+      {/* CASE SUMMARY */}
+      <section className="py-14 lg:py-16 bg-surface">
+        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+          <p className="text-xs uppercase tracking-widest text-accent mb-6">Case summary</p>
+          <CaseSummary
+            evidenceType="Client-maintained tracker. Anonymized practitioner record."
+            startingPoint="Tracker score 79/125."
+            endPoint="Tracker score 4/125 at 90 days — approximately 95% reduction."
+            functionalOutcome="Driving range expanded from roughly five miles beyond the city limits to 15-, 100-, and eventually 200-mile drives."
+          />
+        </div>
+      </section>
+
       {/* SUMMARY */}
       <section className="py-14 lg:py-16">
         <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
@@ -95,7 +83,7 @@ export default function DrivingPanicCase() {
             <div className="space-y-4">
               <p className="text-base text-ink-light leading-relaxed">
                 After a severe panic episode on the road, the client was unable to drive
-                beyond roughly five miles outside the city boundary. The visible problem
+                more than roughly five miles beyond the city limits. The visible problem
                 was a driving panic pattern.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
@@ -126,7 +114,7 @@ export default function DrivingPanicCase() {
               <p className="text-base text-ink-light leading-relaxed">
                 The client experienced panic symptoms while driving following a severe road
                 episode. He was unable to drive more than roughly five miles beyond the
-                city boundary at the start of the engagement.
+                city limits at the start of the engagement.
               </p>
               <p className="text-base text-ink-light leading-relaxed">
                 Alongside this, he was carrying sustained overload from a major
@@ -203,13 +191,13 @@ export default function DrivingPanicCase() {
               Self-reported by the client.
             </p>
 
-            <div className="overflow-x-auto mb-5">
-              <table className="w-full text-sm border-collapse max-w-lg">
+            <div className="table-card overflow-x-auto max-w-lg mb-5">
+              <table className="w-full text-sm border-collapse">
                 <thead>
-                  <tr className="border-b border-border">
-                    <th className="text-left py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Timepoint</th>
-                    <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Score / 125</th>
-                    <th className="text-right py-3 text-xs uppercase tracking-widest text-muted-light font-normal">Change from initial</th>
+                  <tr className="table-card-head border-b border-border">
+                    <th className="text-left py-4 px-5 text-xs uppercase tracking-widest text-muted-light font-normal">Timepoint</th>
+                    <th className="text-right py-4 px-5 text-xs uppercase tracking-widest text-muted-light font-normal">Score / 125</th>
+                    <th className="text-right py-4 px-5 text-xs uppercase tracking-widest text-muted-light font-normal">Change from initial</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -218,10 +206,10 @@ export default function DrivingPanicCase() {
                     { tp: "60 days", score: "40", change: "−49%" },
                     { tp: "90 days", score: "4", change: "−95%" },
                   ].map((row) => (
-                    <tr key={row.tp} className="border-b border-border-light">
-                      <td className="py-3 pr-6 text-ink-light">{row.tp}</td>
-                      <td className="py-3 pr-6 text-right font-medium text-ink-light">{row.score}</td>
-                      <td className="py-3 text-right font-medium text-accent">{row.change}</td>
+                    <tr key={row.tp} className="border-b border-border-light last:border-b-0">
+                      <td className="py-5 px-5 text-base font-medium text-ink">{row.tp}</td>
+                      <td className="py-5 px-5 text-right font-medium text-ink-light tabular-nums">{row.score}</td>
+                      <td className="py-5 px-5 text-right font-medium text-accent tabular-nums">{row.change}</td>
                     </tr>
                   ))}
                 </tbody>

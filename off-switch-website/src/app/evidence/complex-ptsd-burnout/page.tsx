@@ -1,6 +1,7 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Button from "@/components/ui/Button";
+import CaseSummary from "@/components/blocks/CaseSummary";
 
 export const metadata: Metadata = {
   title: "Complex PTSD and Burnout | Evidence",
@@ -33,34 +34,9 @@ export default function ComplexPtsdBurnout() {
             </p>
             <p className="text-sm text-deep-muted/70 leading-relaxed max-w-2xl">
               Client-maintained tracker. Anonymized practitioner record. Not a controlled
-              study. Prior insight-based work had not resolved the pattern.
+              study. Prior insight-based work had helped the client understand the
+              pattern, but had not resolved the underlying activation.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* CASE SUMMARY */}
-      <section className="py-14 lg:py-16 bg-surface">
-        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
-          <p className="text-xs uppercase tracking-widest text-accent mb-6">Case summary</p>
-          <div className="max-w-3xl overflow-x-auto">
-            <table className="w-full text-sm border-collapse">
-              <tbody>
-                {[
-                  ["Evidence type", "Client-maintained self-rated tracker. Anonymized practitioner record."],
-                  ["Starting point", "Tracker score 72/105."],
-                  ["End point", "Tracker score 7/105 at six-week post-engagement follow-up — approximately 90% reduction."],
-                  ["Functional outcome", "Work boundaries established. Agency in practical and financial life areas restored. Close relationships reopened."],
-                ].map(([label, value]) => (
-                  <tr key={label as string} className="border-b border-border-light">
-                    <td className="py-3 pr-6 text-xs uppercase tracking-widest text-muted-light align-top w-44">
-                      {label}
-                    </td>
-                    <td className="py-3 text-ink-light leading-relaxed">{value}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
           </div>
         </div>
       </section>
@@ -85,6 +61,19 @@ export default function ComplexPtsdBurnout() {
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* CASE SUMMARY */}
+      <section className="py-14 lg:py-16 bg-surface">
+        <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+          <p className="text-xs uppercase tracking-widest text-accent mb-6">Case summary</p>
+          <CaseSummary
+            evidenceType="Client-maintained self-rated tracker. Anonymized practitioner record."
+            startingPoint="Tracker score 72/105."
+            endPoint="Tracker score 7/105 at six-week post-engagement follow-up — approximately 90% reduction."
+            functionalOutcome="Work boundaries established. Agency in practical and financial life areas restored. Close relationships reopened."
+          />
         </div>
       </section>
 
@@ -202,13 +191,13 @@ export default function ComplexPtsdBurnout() {
               Self-reported by the client at four time points.
             </p>
 
-            <div className="overflow-x-auto mb-5">
-              <table className="w-full text-sm border-collapse max-w-lg">
+            <div className="table-card overflow-x-auto max-w-lg mb-5">
+              <table className="w-full text-sm border-collapse">
                 <thead>
-                  <tr className="border-b border-border">
-                    <th className="text-left py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Timepoint</th>
-                    <th className="text-right py-3 pr-6 text-xs uppercase tracking-widest text-muted-light font-normal">Score / 105</th>
-                    <th className="text-right py-3 text-xs uppercase tracking-widest text-muted-light font-normal">Change from baseline</th>
+                  <tr className="table-card-head border-b border-border">
+                    <th className="text-left py-4 px-5 text-xs uppercase tracking-widest text-muted-light font-normal">Timepoint</th>
+                    <th className="text-right py-4 px-5 text-xs uppercase tracking-widest text-muted-light font-normal">Score / 105</th>
+                    <th className="text-right py-4 px-5 text-xs uppercase tracking-widest text-muted-light font-normal">Change from baseline</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -218,10 +207,10 @@ export default function ComplexPtsdBurnout() {
                     { tp: "Endpoint (~2 months)", score: "23", change: "−68%" },
                     { tp: "6-week follow-up", score: "7", change: "~−90%" },
                   ].map((row) => (
-                    <tr key={row.tp} className="border-b border-border-light">
-                      <td className="py-3 pr-6 text-ink-light">{row.tp}</td>
-                      <td className="py-3 pr-6 text-right font-medium text-ink-light">{row.score}</td>
-                      <td className="py-3 text-right font-medium text-accent">{row.change}</td>
+                    <tr key={row.tp} className="border-b border-border-light last:border-b-0">
+                      <td className="py-5 px-5 text-base font-medium text-ink">{row.tp}</td>
+                      <td className="py-5 px-5 text-right font-medium text-ink-light tabular-nums">{row.score}</td>
+                      <td className="py-5 px-5 text-right font-medium text-accent tabular-nums">{row.change}</td>
                     </tr>
                   ))}
                 </tbody>

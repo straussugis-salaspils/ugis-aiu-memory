@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import Button from "@/components/ui/Button";
 import { TestimonialCard } from "@/components/blocks/TestimonialCard";
@@ -63,7 +63,9 @@ export default function Home() {
             <strong className="font-bold text-accent">42&ndash;60%</strong>,
             sustained at one-month follow-up. Developed over{" "}
             <strong className="font-bold">30 years</strong> of clinical and
-            institutional practice.
+            institutional practice. Across measured cohorts, the average
+            symptom reduction was sustained at one-month follow-up; external
+            conditions during the program had not changed.
           </p>
         </div>
       </section>
@@ -159,7 +161,7 @@ export default function Home() {
               },
               {
                 num: "03",
-                title: "Structure",
+                title: "Integrate",
                 body: "Make the change hold without ongoing practitioner involvement. Behavioral architecture, life structure, and the patterns that are now visible once the emotional weight is cleared.",
                 label: "Integration",
               },
@@ -223,6 +225,11 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <p className="text-base text-ink-light leading-relaxed mb-8 max-w-2xl">
+            What changes when the work is completed: the pattern stops returning
+            the same way; sleep and recovery come back; the response that did
+            not yield to insight does.
+          </p>
           <Button href="/who-this-is-for" variant="ghost" size="md">
             Dealing with a specific pattern →
           </Button>
@@ -276,9 +283,12 @@ export default function Home() {
       {/* AUDIENCE PATHS */}
       <section className="py-20 lg:py-24 bg-surface">
         <div className="max-w-screen-xl mx-auto px-6 lg:px-10">
-          <h2 className="font-serif text-3xl lg:text-4xl font-normal text-ink mb-10 tracking-display">
+          <h2 className="font-serif text-3xl lg:text-4xl font-normal text-ink mb-4 tracking-display">
             Individual or organizational
           </h2>
+          <p className="text-base text-ink-light leading-relaxed mb-10 max-w-2xl">
+            What this work produces is different by path.
+          </p>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 max-w-4xl">
             <div className="border border-border bg-white p-10 lg:p-12 flex flex-col">
               <p className="text-xs uppercase tracking-widest text-accent mb-5">
@@ -287,26 +297,34 @@ export default function Home() {
               <h3 className="font-serif text-2xl lg:text-3xl font-normal text-ink mb-4">
                 For individuals
               </h3>
-              <p className="text-sm text-muted leading-relaxed mb-8 flex-1">
+              <p className="text-sm text-muted leading-relaxed mb-4">
                 Anxiety, trauma load, burnout, emotional triggers, overload. For people
                 who have not resolved this through previous approaches.
+              </p>
+              <p className="text-sm text-ink-light leading-relaxed mb-8 flex-1">
+                Typical close-state: the recurring pattern stops returning the same way;
+                sleep and recovery come back.
               </p>
               <Button href="/one-to-one" variant="outline" size="md">
                 See how 1:1 works
               </Button>
             </div>
-            <div className="border-2 border-accent/30 bg-surface p-10 lg:p-12 flex flex-col">
+            <div className="border border-border bg-white p-10 lg:p-12 flex flex-col">
               <p className="text-xs uppercase tracking-widest text-accent mb-5">
-                Institutional work
+                Organizational work
               </p>
               <h3 className="font-serif text-2xl lg:text-3xl font-normal text-ink mb-4">
-                For institutions
+                For organizations
               </h3>
-              <p className="text-sm text-muted leading-relaxed mb-8 flex-1">
+              <p className="text-sm text-muted leading-relaxed mb-4">
                 Structured group delivery for organizations supporting teams under pressure, crisis exposure, burnout risk, or accumulated emotional load. Field-tested at 7,000-participant scale.
               </p>
-              <Button href="/for-institutions" variant="primary" size="md">
-                See institutional formats
+              <p className="text-sm text-ink-light leading-relaxed mb-8 flex-1">
+                Typical close-state: recovery capacity restored, decision quality
+                recovered, function held under sustained pressure.
+              </p>
+              <Button href="/for-organizations" variant="primary" size="md">
+                See organizational formats
               </Button>
             </div>
           </div>
@@ -329,10 +347,10 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button href="https://calendly.com/ugisstrauss/private-1to1-fit-conversation" variant="primary" size="lg">
-                Book a consultation
+                Book a first conversation
               </Button>
               <Button href="https://tally.so/r/441ZOd" variant="ghost-light" size="lg">
-                Institutional inquiry →
+                Organizational inquiry →
               </Button>
             </div>
             <p className="mt-8 text-sm text-deep-muted">

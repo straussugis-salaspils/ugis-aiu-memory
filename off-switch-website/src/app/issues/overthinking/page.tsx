@@ -24,7 +24,7 @@ export default function Overthinking() {
         "Searching for the right interpretation, the perfect decision, the explanation that will finally settle the question. Brief relief from a round of analysis, followed by the mind returning to the same material.",
         "Difficulty resting even when physically exhausted. The body is done. The mind keeps producing more.",
         "Being mentally drained at the end of a day that, externally, did not demand that much.",
-        "Knowing the thinking is excessive and not being able to stop it. Not from lack of awareness — the awareness is entirely present. The loop continues anyway.",
+        "Knowing the thinking is excessive and still not being able to stop it. Not because awareness is missing — the awareness is already there. The loop continues anyway.",
         "Mindfulness, journaling, or cognitive approaches helping to a point. The loop returning, usually when something is at stake.",
         "The thinking intensifying around specific categories: relationships, risk, conflict, uncertainty, anticipation. Not random. Returning to the same material.",
       ]}
@@ -41,7 +41,7 @@ export default function Overthinking() {
         paragraphs: [
           "The method does not introduce better thoughts or more accurate analysis. It works on the material that is keeping the system activated underneath the loops.",
           "When the activation on specific material reduces — the memories, anticipations, or unresolved situations the mind keeps returning to — the loops responding to that material tend to reduce with it. When a conversation stops replaying or an anticipation stops running, it is usually not because the person decided to stop. The activation underneath changed.",
-          "This is relevant especially for people who already understand themselves well — who can identify exactly what the mind keeps returning to — but still cannot get mental quiet. The understanding is real. The activation underneath it is not resolved by the understanding.",
+          "This is especially relevant for people who already understand themselves well, can identify exactly what the mind keeps returning to, and still cannot get mental quiet. The understanding is real. The activation underneath it is not resolved by the understanding.",
         ],
       }}
       proof={{
@@ -51,10 +51,11 @@ export default function Overthinking() {
         context: "Ukraine",
         cta: { label: "Full documentation on the Evidence page", href: "/evidence" },
       }}
+      proofLabel="Reported individual outcome"
       ctas={{
-        closing: "If the loop keeps returning to the same material, and previous approaches have not changed that, the mechanism page explains what the method is actually working on.",
-        primary: { label: "How the method works", href: "/the-method" },
-        secondary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+        closing: "If the loop keeps returning to the same material, and previous approaches have not changed that, this page explains what the method is actually working on.",
+        primary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+        secondary: { label: "How the method works", href: "/the-method" },
       }}
     />
     <section className="py-6 lg:py-8 bg-surface">

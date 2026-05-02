@@ -23,20 +23,24 @@ interface CTAs {
 interface IssuePageLayoutProps {
   h1: string;
   intro: string[];
+  safetyNote?: string;
   whatItLooksLike: string[];
   mechanism: Section;
   methodSection: Section;
   proof: Proof;
+  proofLabel?: string;
   ctas: CTAs;
 }
 
 export default function IssuePageLayout({
   h1,
   intro,
+  safetyNote,
   whatItLooksLike,
   mechanism,
   methodSection,
   proof,
+  proofLabel,
   ctas,
 }: IssuePageLayoutProps) {
   return (
@@ -60,6 +64,11 @@ export default function IssuePageLayout({
                 </p>
               ))}
             </div>
+            {safetyNote && (
+              <p className="text-sm text-deep-muted leading-relaxed max-w-2xl mt-8 pt-6 border-t border-deep-border">
+                {safetyNote}
+              </p>
+            )}
           </div>
         </div>
       </section>
@@ -132,7 +141,7 @@ export default function IssuePageLayout({
         <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
           <div className="max-w-2xl">
             <p className="text-xs uppercase tracking-widest text-accent-dim mb-6">
-              What people report
+              {proofLabel ?? "What people report"}
             </p>
             <div className="border-l-2 border-accent-dim pl-6 py-1 mb-4">
               <blockquote className="text-base text-deep-text/80 leading-relaxed italic mb-3">

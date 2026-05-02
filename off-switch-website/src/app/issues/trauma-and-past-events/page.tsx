@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import IssuePageLayout from "@/components/blocks/IssuePageLayout";
 
 export const metadata: Metadata = {
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
 
 export default function TraumaAndPastEvents() {
   return (
+    <>
     <IssuePageLayout
       h1="Trauma and Past Events"
       intro={[
@@ -40,6 +42,7 @@ export default function TraumaAndPastEvents() {
           "The method works on the activation attached to specific memories and experiences — not on the narrative of what happened. The events are not relived or recounted in detail. The body's stored response to the material is what is worked on.",
           "The second phase of the method works through the emotional history — not only the presenting event, but the full range of past material that may still be carrying activation. When the memory no longer produces a significant response, work on that target ends. What changes is not the memory — it is what the memory still does in the body.",
           "This is not insight-based work. It does not require understanding more than you already do. It addresses what the understanding left unchanged.",
+          "This is not crisis care or a substitute for medical or psychiatric support when that is needed.",
         ],
       }}
       proof={{
@@ -57,5 +60,26 @@ export default function TraumaAndPastEvents() {
         secondary: { label: "How the method works", href: "/the-method" },
       }}
     />
+    <section className="py-6 lg:py-8 bg-surface">
+      <div className="max-w-[1120px] mx-auto px-6 lg:px-12">
+        <div className="max-w-3xl border-t border-border pt-6 space-y-3">
+          <p className="text-sm text-muted leading-relaxed">
+            If past events still produce intrusive responses or hypervigilance,{" "}
+            <Link href="/issues/ptsd" className="text-accent hover:text-accent-dim transition-colors">
+              PTSD
+            </Link>{" "}
+            may be more specific.
+          </p>
+          <p className="text-sm text-muted leading-relaxed">
+            If specific cues from those events keep firing,{" "}
+            <Link href="/issues/emotional-triggers" className="text-accent hover:text-accent-dim transition-colors">
+              Recurring Triggers
+            </Link>{" "}
+            may be more specific.
+          </p>
+        </div>
+      </div>
+    </section>
+    </>
   );
 }

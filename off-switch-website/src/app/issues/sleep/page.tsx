@@ -16,13 +16,14 @@ export default function Sleep() {
         "Night removes that. The structure, the tasks, the forward motion that was occupying the activation. When they stop, what was underneath comes forward.",
         "Or the other version: falling asleep isn't the problem. Waking at 3am already activated is. Lying there, waiting for the alarm, unable to get back. The night didn't start it. It just stopped covering it.",
       ]}
+      safetyNote="If sleep disruption is new, severe, medically unexplained, or connected to medication, substances, breathing problems, pain, hormonal changes, or psychiatric instability, those causes should be assessed first. This page is about recurring night anxiety and body-level activation that continues after standard explanations and sleep-habit fixes have not resolved it."
       whatItLooksLike={[
         "The mind starts as soon as you lie down. Not because there's something to solve — because the activation that was occupied all day is now free.",
         "The body won't settle: jaw, chest, stomach, shoulders still holding the day when they should be releasing it.",
         "Waking between 2 and 4am already in a state. Not drifting into wakefulness — arriving there with the anxiety already running, already in motion before you've decided to be awake.",
         "Bedtime becoming something to dread. Not fear exactly. The body already knowing what's coming and tightening before you get there.",
         "The anxiety that compounds itself: knowing tonight may be hard, and the knowing making it more likely.",
-        "Waking unrefreshed despite adequate hours. Dreams that continue the day rather than interrupt it.",
+        "Waking emotionally drained after a night of alarm, rumination, or repeated activation. Dreams that continue the day rather than interrupt it.",
         "Having tried the obvious approaches — consistent schedule, no screens, less caffeine — without lasting results. Not because the advice is wrong. Because the problem is not the habits.",
       ]}
       mechanism={{
@@ -39,7 +40,7 @@ export default function Sleep() {
         paragraphs: [
           "The first phase of the method reduces what the body is still carrying into the night — the anticipatory anxiety that begins as the day ends, the physical tension that remains when everything stops.",
           "The second phase addresses the specific material the mind keeps returning to when nothing else is competing for its attention: the unresolved concerns, the persistent memories, the situations still active underneath. When that material no longer activates, the mind no longer needs to return to it at 3am.",
-          "Sleep typically improves without becoming the target. What was disrupting it changes. The sleep follows.",
+          "Sleep often improves as the underlying activation reduces, but the method does not treat sleep as an isolated problem. What was disrupting it changes; sleep may then follow.",
         ],
       }}
       proof={{
@@ -48,10 +49,11 @@ export default function Sleep() {
         attribution: "Elena Kopychenko",
         cta: { label: "Full documentation on the Evidence page", href: "/evidence" },
       }}
+      proofLabel="Reported individual outcome"
       ctas={{
         closing: "If sleep is the presenting problem and the standard fixes haven't moved it, the mechanism explanation on The Method page is the starting point.",
-        primary: { label: "How the method works", href: "/the-method" },
-        secondary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+        primary: { label: "Book a first conversation", href: "https://calendly.com/ugisstrauss/private-1to1-fit-conversation" },
+        secondary: { label: "How the method works", href: "/the-method" },
       }}
     />
   );
